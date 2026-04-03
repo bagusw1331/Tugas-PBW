@@ -1,0 +1,121 @@
+/* Mengatur seluruh tampilan dasar halaman */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Jenis huruf */
+    background-color: #ffffff; /* Warna background putih */
+    margin: 0; /* Menghilangkan margin default browser */
+    padding: 0; /* Menghilangkan padding default */
+}
+
+/* Membuat konten berada di tengah dan membatasi lebar */
+.wrapper {
+    max-width: 525px; /* Lebar maksimal konten */
+    margin: 40px auto; /* Tengah secara horizontal */
+}
+
+/* Mengatur tulisan "Category" */
+.wrapper > p:first-child {
+    text-align: center; /* Rata tengah */
+    color: #6b7280; /* Warna abu-abu */
+    font-size: 14px; /* Ukuran kecil */
+    font-weight: 500; /* Ketebalan sedang */
+}
+
+/* Mengatur judul utama */
+.title {
+    text-align: center;
+    font-size: 35px; /* Ukuran besar */
+    font-weight: 800; /* Sangat tebal */
+    color: #0f172a; /* Warna gelap */
+    margin: 10px 0;
+}
+
+/* Mengatur teks author */
+.author {
+    text-align: center;
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 35px;
+}
+
+/* Judul daftar isi */
+.daftarisi h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+/* Mengatur jarak angka list */
+.daftarisi ol {
+    padding-left: 18px;
+}
+
+/* Mengatur warna teks list */
+.daftarisi li {
+    color: #3b82f6; /* Warna biru */
+    margin: 4px 0;
+    font-weight: 500;
+}
+
+/* Mengatur warna angka pada list */
+.daftarisi li::marker {
+    color: #6b7280; /* Warna abu untuk angka */
+}
+
+/* Mengatur judul setiap section */
+.content h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* Paragraf pertama */
+.p1 {
+    text-align: justify; /* Rata kiri kanan */
+    line-height: 1.7; /* Jarak antar baris */
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+/* Paragraf biasa */
+.text {
+    text-align: justify;
+    line-height: 1.7;
+    color: #6b7280;
+    margin-bottom: 20px;
+    clear: left; /* Agar tidak naik ke samping dropcap */
+}
+
+/* Style tambahan pada sebagian teks */
+.text1 {
+    text-align: justify;
+    line-height: 3.0; /* Jarak baris lebih renggang */
+    color: #6b7280;
+    margin-bottom: 20px;
+    clear: left;
+}
+
+/* Mengubah warna paragraf terakhir */
+.last {
+    color: #374151;
+}
+
+/* Huruf pertama besar (dropcap) */
+.dropcap {
+    float: left; /* Membuat huruf berada di kiri */
+    font-size: 40px; /* Ukuran besar */
+    font-weight: 700;
+    line-height: 1;
+    margin-right: 5px; /* Jarak ke kanan */
+    margin-top: 2px;
+    color: #0f172a;
+}
+
+/* Style untuk sumber referensi */
+.cite {
+    font-size: 14px;
+    color: #9ca3af;
+    margin-top: -10px; /* Menggeser sedikit ke atas */
+    font-style: italic;
+}

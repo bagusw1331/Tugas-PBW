@@ -1,0 +1,108 @@
+/* no1 */
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.no1 {
+  padding-top: 32px;
+  height: 100vh; /* biar tingginya full selayar */
+  background-color: rgb(246, 246, 244);
+  display: flex; /* ngubah ukuran elemen jadi seukuran konten elemennya dan ga mentok selebar satu layar. Biar lebih gampang di-styling juga */
+  flex-direction: column; /* karena elemennya seukuran konten, jadi mereka bakal jadi baris. Bukan kolom. Lewat command ini, mereka jadi kolom */
+  align-items: center; /* ini problem tadi wkwk. Ini biar semua elemennya center */
+}
+
+.formarea {
+  width: 40vw; /* ukuran input di form supaya sesuai  */
+}
+
+.title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.inputarea {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.inputarea .input-label {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.radio-choice {
+  font-size: 12px;
+}
+
+input,
+textarea,
+select {
+  padding: 4px 2px;
+  border: solid 1px lightgray;
+  border-radius: 4px;
+}
+
+button {
+  font-weight: 700;
+  padding: 8px 12px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  font-weight: 700;
+  background-color: transparent;
+  color: green;
+  border: solid 1.5px green;
+  transition: ease-in-out 0.5s; /* mengatur transisi agar animasi hovernya mulus */
+  transform: translateY(-5px); /* mengubah lokasi berdasarkan sumbu y */
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* ngasih shadow. Arti 0px dan seterusnya itu: 0px = posisi shadow berdasarkan sumbu x.
+   4px = posisi shadow berdasarkan sumbu y. 8px = seberapa blur shadow. rgba (red, green, blue, alpha (alpha adalah seberapa transparan)) */
+}
+
+
+/* no2 */
+h1 {
+    font-weight: bold;
+    text-align: center;
+}
+table {
+    /* border-collapse: collapse untuk menggabungkan garis tabel agar tidak terlihat ganda. */
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+th {
+    background-color: #ffffff;
+}
+
+/* No3 */
+
+
+.container{
+    width: 600px;
+    margin: auto;
+}
+
+.gallery{
+    float: left;
+    margin: 5px;
+}
+
+.gallery img{
+    width: 180px;
+    height: 180px;
+}
